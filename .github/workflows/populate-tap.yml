@@ -12,7 +12,7 @@ on:
         description: The destination branch for output (amended if it already exists; never force-overwritten).
         required: true
         type: string
-        default: main
+        default: tap
 
       owner:
         description: "GitHub owner of the repositories being packaged (default/empty interpreted as repository_owner)."
